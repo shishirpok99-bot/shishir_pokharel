@@ -1,0 +1,117 @@
+<!doctype html>
+<!-- This website template was created by: Shishir Pokharel -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Articles - 100SMILES Dental Care</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- HEADER WITH HAMBURGER MENU -->
+<header class="site-header">
+
+  <a href="index.html" class="brand clickable-brand">
+    <h1>100SMILES Dental Care</h1>
+    <p>Friendly family dental care in Razole</p>
+  </a>
+
+  <!-- Hamburger Icon -->
+  <button class="hamburger" id="hamburgerBtn">&#9776;</button>
+
+  <!-- Desktop Navigation -->
+  <nav class="site-nav desktop-nav">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- MOBILE NAV OUTSIDE HEADER -->
+<nav class="mobile-nav" id="mobileNav">
+  <button class="close-btn" id="closeBtn">&times;</button>
+  <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="articles.html">Articles</a></li>
+      <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section>
+  <h2>Dental Health Articles</h2>
+  <p>Short, practical tips to help you look after your mouth every day.</p>
+
+  <ul class="article-list">
+    <li><strong>The Importance of Regular Dental Check-Ups</strong> - why check-ups matter for long-term health.</li>
+    <li><strong>Tips for Maintaining Oral Hygiene</strong> - simple daily steps for fresher breath and stronger teeth.</li>
+    <li><strong>Understanding Dental Implants</strong> - how implants can replace missing teeth.</li>
+    <li><strong>How to Choose the Right Toothbrush</strong> - what to look for in a toothbrush for different ages.</li>
+  </ul>
+
+  <article id="annual-checkups">
+    <h3>The Importance of Annual Dental Check-ups: Investing in Lifelong Dental Health</h3>
+    <p>Our smiles bring confidence and wellbeing into everyday life. A key part of protecting that smile is prioritising preventive care through an Annual Dental Check-up.</p>
+
+    <ul>
+      <li><strong>Early detection of health issues:</strong> regular check-ups give your dentist the chance to spot potential problems early, before they become painful or complex.</li>
+      <li><strong>Strong preventive care:</strong> professional cleans and routine examinations help protect you from serious, sometimes life-threatening dental diseases.</li>
+      <li><strong>Tailored nutritional guidance:</strong> your dentist can discuss your diet, stage of life and habits, then suggest changes that support better dental health.</li>
+      <li><strong>Dental health evaluation:</strong> your teeth and gums are checked for signs of disease, with practical advice on daily care and long-term maintenance.</li>
+      <li><strong>Holistic wellbeing:</strong> good oral health supports overall health. Regular visits help you build habits that support a longer, healthier life.</li>
+      <li><strong>Support with changes in behaviour or comfort:</strong> if you notice changes in your mouth, comfort or habits, the Annual Dental Check-up is a chance to talk through concerns and get personalised solutions.</li>
+    </ul>
+
+    <p>Investing in an Annual Dental Check-up is an investment in lifelong dental health. Booking your yearly visit keeps problems small, builds trust with your dental team, and helps you enjoy a confident, comfortable smile.</p>
+  </article>
+</section>
+
+<section>
+  <h2>Helpful Links</h2>
+  <ul>
+    <li><a href="https://www.teeth.org.au" target="_blank" rel="noopener">Australian Dental Association - Teeth.org.au</a></li>
+    <li><a href="https://www.healthdirect.gov.au/dental-care" target="_blank" rel="noopener">HealthDirect - Dental Care Advice</a></li>
+    <li><a href="https://raisingchildren.net.au/guides/a-z-health-reference/dental-care" target="_blank" rel="noopener">Raising Children - Kids' Dental Health</a></li>
+  </ul>
+
+  <p>These links are from trusted Australian sources and give reliable advice about dental care,
+  kids' teeth, and when to see a dentist.</p>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>100SMILES Dental Care</strong> - 33 Fantail Street, Razole QLD</p>
+  <p>Phone:
+    <a href="tel:0750005599">07 5000 5599</a> 
+    Email:
+    <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a>
+  </p>
+  <p>Open Mon-Fri 8:30am-6:30pm , Sat-Sun 8:30am-1pm</p>
+  <p>&copy; 2025 100SMILES Dental Care. Created by Shishir.</p>
+</footer>
+
+<script>
+const hamburger = document.getElementById('hamburgerBtn');
+const mobileNav = document.getElementById('mobileNav');
+const closeBtn = document.getElementById('closeBtn');
+
+hamburger.addEventListener('click', () => {
+  mobileNav.classList.add('open');
+});
+
+closeBtn.addEventListener('click', () => {
+  mobileNav.classList.remove('open');
+});
+</script>
+
+</body>
+</html>

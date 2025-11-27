@@ -1,0 +1,101 @@
+<!doctype html>
+<!-- This website template was created by: Shishir Pokharel -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Booking</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- HEADER WITH HAMBURGER MENU -->
+<header class="site-header">
+
+  <a href="index.html" class="brand clickable-brand">
+    <h1>100SMILES Dental Care</h1>
+    <p>Friendly family dental care in Razole</p>
+  </a>
+
+  <!-- Hamburger Button -->
+  <button class="hamburger" id="hamburgerBtn">&#9776;</button>
+
+  <!-- Desktop Nav -->
+  <nav class="site-nav desktop-nav">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- MOBILE NAV OUTSIDE HEADER -->
+<nav class="mobile-nav" id="mobileNav">
+  <button class="close-btn" id="closeBtn">&times;</button>
+  <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="articles.html">Articles</a></li>
+      <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+<section>
+  <h2>Online Booking</h2>
+  <p>Complete the form below to request an appointment. We will contact you to confirm the date and time.</p>
+
+  <form id="bookingForm" action="thankyou.html" method="post" novalidate>
+
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required minlength="3"><br><br>
+
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" pattern="[0-9+ ]{6,}" required><br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" minlength="10" required></textarea><br><br>
+
+    <button type="submit" class="cta-button">Send Message</button>
+
+  </form>
+</section>
+</main>
+
+<footer>
+  <p><strong>100SMILES Dental Care</strong> - 33 Fantail Street, Razole QLD</p>
+  <p>Phone:
+    <a href="tel:0750005599">07 5000 5599</a>
+    Email:
+    <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a>
+  </p>
+  <p>Open Mon-Fri 8:30am-6:30pm , Sat-Sun 8:30am-1pm</p>
+  <p>&copy; 2025 100SMILES Dental Care. Created by Shishir.</p>
+</footer>
+
+<script src="js/validation.js"></script>
+
+<script>
+const hamburger = document.getElementById('hamburgerBtn');
+const mobileNav = document.getElementById('mobileNav');
+const closeBtn = document.getElementById('closeBtn');
+
+hamburger.addEventListener('click', () => {
+  mobileNav.classList.add('open');
+});
+
+closeBtn.addEventListener('click', () => {
+  mobileNav.classList.remove('open');
+});
+</script>
+
+</body>
+</html>

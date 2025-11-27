@@ -1,0 +1,378 @@
+/*
+Author: Shishir Pokharel
+*/
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #222;
+  background-color: #fff;
+  font-size: 1rem;
+}
+
+/* Header and nav */
+.site-header {
+  background-color: #2b8f8f;
+  color: #fff;
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.brand h1 {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.brand p {
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.site-nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.site-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* Page layout */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+main h2 {
+  font-size: 1.3rem;
+  color: #004d73;
+  margin-bottom: 0.5rem;
+}
+
+main h3 {
+  font-size: 1rem;
+  color: #004d73;
+  margin-bottom: 0.5rem;
+}
+
+main p,
+main li {
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+/*  Responsive card layout (services, team, article previews) */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.card {
+  border: 1px solid #ccc;
+  flex: 1 1 250px;
+  max-width: 300px;
+  background-color: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-body {
+  padding: 0.75rem;
+}
+
+/* Contact layout */
+.contact-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.contact-box {
+  flex: 1 1 260px;
+  max-width: 350px;
+}
+
+/* Footer */
+footer {
+  background-color: #2b8f8f;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+  margin-top: 2rem;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* hero area */
+.hero {
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.hero img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+/* responsive */
+@media (max-width: 800px) {
+
+  .hero {
+    display: none;
+  }
+
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .site-nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+  }
+
+  /* cards become 1 per row */
+  .cards {
+    flex-direction: column;
+  }
+
+  .card {
+    max-width: 100%;
+  }
+
+  /* contact boxes vertical */
+  .contact-wrap {
+    flex-direction: column;
+  }
+
+  main {
+    padding: 1rem;
+  }
+}
+
+/* CTA buttons */
+.cta-button {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background: #ff7a3c;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+
+.mission {
+  background: #f0fbfb;
+  border-left: 4px solid #2b8f8f;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.hero img, .cards img {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Success message box for contact form */
+.success-box {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  background-color: #e0f8e9;
+  border: 1px solid #4caf50;
+  color: #155724;
+  font-weight: bold;
+}
+
+/* Map iframe */
+.map-wrapper {
+  margin-top: 1rem;
+  max-width: 100%;
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 300px;
+  border: 0;
+}
+
+/* Offer Section Highlight */
+.offer-box {
+  background-color: #e8f6ff;
+  padding: 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+  border-left: 5px solid #006699;
+}
+
+.offer-box ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.offer-box li {
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+}
+
+.clickable-brand {
+  text-decoration: none !important;
+  color: #ffffff !important;
+  display: inline-block;
+}
+
+.clickable-brand h1,
+.clickable-brand p {
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+/*HAMBURGER MENU */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Slide-in Mobile Navigation */
+.mobile-nav {
+  position: fixed;
+  top: 0;
+  left: -260px;
+  width: 260px;
+  height: 100%;
+  background-color: #2b8f8f;
+  padding-top: 60px;
+  transition: 0.3s ease;
+  z-index: 9999;
+}
+
+.mobile-nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mobile-nav ul li {
+  margin: 18px 0;
+}
+
+.mobile-nav ul li a {
+  color: #fff;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.mobile-nav.open {
+  left: 0;
+}
+
+/* Close button inside mobile nav */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 32px;
+  border: none;
+  background: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Mobile behaviour */
+@media (max-width: 800px) {
+  .desktop-nav {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+.checkup-package-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 1.5rem auto;
+}
+
+.checkup-package-inner {
+  max-width: 650px;
+  width: 100%;
+  text-align: left;
+}
+
+.checkup-package-inner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.checkup-package-inner h3 {
+  margin-top: 0.5rem;
+}
+
+/* Free checkup highlight box */
+.free-checkup-box {
+  background:#f2f9fb;
+  border-left:6px solid #007a8a;
+  padding:20px;
+  margin:30px 0;
+  border-radius: 8px;
+}
+
+.free-checkup-box h2 {
+  color:#005f73;
+  margin-top:0;
+}
+
+.free-checkup-intro {
+  font-size:1.1rem;
+}
+
+.limited-slots {
+  color:#c10000;
+  margin-bottom:10px;
+}
+
+.limited-slots-note {
+  color:#c10000;
+  margin-top:0;
+}

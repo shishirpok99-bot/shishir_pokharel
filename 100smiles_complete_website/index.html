@@ -1,0 +1,126 @@
+<!doctype html>
+<!-- This website template was created by: Shishir Pokharel -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - 100SMILES Dental Care</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <!-- Clickable Brand -->
+  <a href="index.html" class="brand clickable-brand">
+    <h1>100SMILES Dental Care</h1>
+    <p>Friendly family dental care in Razole</p>
+  </a>
+
+  <!-- Hamburger Icon (mobile only) -->
+  <button class="hamburger" id="hamburgerBtn">&#9776;</button>
+
+  <nav class="mobile-nav" id="mobileNav">
+    <button class="close-btn" id="closeBtn">&times;</button>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Desktop Navigation  -->
+  <nav class="site-nav desktop-nav">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+</header>
+
+<section class="hero">
+  <img src="images/AdobeStock_3Dteeth.jpeg" alt="Dental care hero image">
+</section>
+
+<main>
+
+<section>
+  <h2>Welcome to 100SMILES Dental Care</h2>
+  <p>With over 50 years of experience in dental care, we provide friendly, reliable, and compassionate services for every age.</p>
+
+  <p>Our team offers a full spectrum of preventive and restorative care, from routine wellness check-ups and cleanings to dental implants, orthodontics, cosmetic dentistry, and emergency treatment. We also focus on patient education so you can make confident decisions about your oral health, including nutritional guidance, oral hygiene tips and support when something suddenly goes wrong.</p>
+
+  <p><strong>Online booking now available:</strong> use our secure online booking form to choose a time that suits you, or contact us by phone or email.</p>
+
+  <div class="offer-box">
+    <ul>
+      <li><strong>25% discount</strong> on your next dental visit when you book through our online booking form.</li>
+      <li><strong>Free dental checkup</strong> on Saturday 5th July from 9:00 a.m. - limited slots available.</li>
+      <li><strong>10% discount</strong> on your Annual Dental Check-Up at 100SMILES Dental Care until April 30.</li>
+    </ul>
+  </div>
+
+  <p>Call <a href="tel:0750005599">07 5000 5599</a> or email
+  <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a>.
+  See details on our <a href="contact.html">Contact page</a>.</p>
+
+  <p><a href="booking.html" class="cta-button" rel="noopener">Book online now</a></p>
+</section>
+
+<section>
+  <h2>Why regular dental check-ups matter</h2>
+  <p>Regular visits mean we can catch problems early, keep teeth clean, and give you
+  personal advice about hygiene and diet. Good mouth health supports your whole body
+  health and confidence.</p>
+</section>
+
+<section class="cards">
+  <article class="card">
+    <img src="images/happy_family.jpg" alt="Smiling family">
+    <div class="card-body">
+      <h3>All ages welcome</h3>
+      <p>From a child's first appointment to long-term care for retirees, we listen first and
+      make sure you feel comfortable.</p>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="images/service_cleaning.jpg" alt="Dental cleaning">
+    <div class="card-body">
+      <h3>Prevention first</h3>
+      <p>Check-ups, cleans, and X-rays (if needed) help stop small issues becoming painful
+      and expensive later.</p>
+    </div>
+  </article>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>100SMILES Dental Care</strong> - 33 Fantail Street, Razole QLD</p>
+  <p>Phone: <a href="tel:0750005599">07 5000 5599</a> 
+     Email: <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></p>
+  <p>Open Mon-Fri 8:30am-6:30pm , Sat-Sun 8:30am-1pm</p>
+  <p>&copy; 2025 100SMILES Dental Care. Created by Shishir.</p>
+</footer>
+
+<script>
+const hamburger = document.getElementById('hamburgerBtn');
+const mobileNav = document.getElementById('mobileNav');
+const closeBtn = document.getElementById('closeBtn');
+
+hamburger.addEventListener('click', () => {
+  mobileNav.classList.add('open');
+});
+
+closeBtn.addEventListener('click', () => {
+  mobileNav.classList.remove('open');
+});
+</script>
+
+</body>
+</html>

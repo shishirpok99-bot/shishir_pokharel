@@ -1,0 +1,123 @@
+<!doctype html>
+<!-- This website template was created by: Shishir Pokharel -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Team - 100SMILES Dental Care</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- HEADER WITH HAMBURGER MENU -->
+<header class="site-header">
+
+  <a href="index.html" class="brand clickable-brand">
+    <h1>100SMILES Dental Care</h1>
+    <p>Friendly family dental care in Razole</p>
+  </a>
+
+  <!-- Hamburger Icon -->
+  <button class="hamburger" id="hamburgerBtn">&#9776;</button>
+
+  <!-- Desktop Navigation -->
+  <nav class="site-nav desktop-nav">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="articles.html">Articles</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- MOBILE NAV OUTSIDE HEADER -->
+<nav class="mobile-nav" id="mobileNav">
+  <button class="close-btn" id="closeBtn">&times;</button>
+  <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="articles.html">Articles</a></li>
+      <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main>
+<section>
+  <h2>Meet Our Team</h2>
+  <p>We try to make every visit calm and respectful. Our team works together to support your long-term dental health.</p>
+
+  <section class="cards team-cards">
+
+    <article class="card">
+      <img src="images/benedict_sloan.png" alt="Dr Benedict Sloan">
+      <div class="card-body">
+        <h3>Dr. Benedict Sloan (DMD)</h3>
+        <p>Our experienced dentist focused on long-term dental health and overall wellbeing.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/johanna_grey.png" alt="Dr Johanna Grey">
+      <div class="card-body">
+        <h3>Dr. Johanna Grey (DDS, Orthodontics)</h3>
+        <p>Orthodontic specialist helping patients achieve healthy, aligned smiles.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/emily_carter.jpeg" alt="Dr Emily Carter">
+      <div class="card-body">
+        <h3>Dr. Emily Carter (Pediatric Dentist)</h3>
+        <p>Dedicated to children's dental health, creating a gentle and positive experience.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/april_kepner.jpg" alt="April Kepner">
+      <div class="card-body">
+        <h3>April Kepner - Reception</h3>
+        <p>Your first friendly hello, helping with appointments and enquiries.</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="images/richard_attam.jpeg" alt="Richard Attam">
+      <div class="card-body">
+        <h3>Richard Attam (BDS)</h3>
+        <p>Dental Hygienist supporting clean, healthy teeth at every visit.</p>
+      </div>
+    </article>
+
+  </section>
+</section>
+</main>
+
+<footer>
+  <p><strong>100SMILES Dental Care</strong> - 33 Fantail Street, Razole QLD</p>
+  <p>Phone: <a href="tel:0750005599">07 5000 5599</a>  
+  Email: <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></p>
+  <p>Open Mon-Fri 8:30am-6:30pm , Sat-Sun 8:30am-1pm</p>
+  <p>&copy; 2025 100SMILES Dental Care. Created by Shishir.</p>
+</footer>
+
+<!-- HAMBURGER MENU SCRIPT -->
+<script>
+const hamburger = document.getElementById('hamburgerBtn');
+const mobileNav = document.getElementById('mobileNav');
+const closeBtn = document.getElementById('closeBtn');
+
+hamburger.addEventListener('click', () => {
+  mobileNav.classList.add('open');
+});
+
+closeBtn.addEventListener('click', () => {
+  mobileNav.classList.remove('open');
+});
+</script>
+
+</body>
+</html>
